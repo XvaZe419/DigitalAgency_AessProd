@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>AESSPROD — Цифровые решения для бизнеса</title>
+
+    <!-- Основной CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Скрипт -->
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+<header class="navbar">
+    <div class="container nav-inner">
+        <div class="brand">
+            <a href="#hero" class="brand-link">AESSPROD</a>
+            <span class="brand-sub">Цифровые решения для малого бизнеса</span>
+        </div>
+        <nav>
+            <a href="#about">Обо мне</a>
+            <a href="#solutions">Решения</a>
+            <a href="#cases">Кейсы</a>
+            <a href="#contact">Консультация</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="container hero-inner reveal">
+            <div class="hero-text">
+                <h1 class="hero-logo">AESSPROD</h1>
+                <p class="hero-title">Создаю цифровые решения, которые экономят время и увеличивают продажи</p>
+                <p class="hero-sub">CRM-боты, сайты и мини-приложения под малый бизнес — быстро, надёжно, с гарантией.</p>
+                <div class="hero-cta">
+                    <a class="btn-primary" href="#solutions">Смотреть решения</a>
+                    <a class="btn-ghost" href="https://t.me/aessgaz?text=Привет!%20Хочу%20консультацию%20и%20узнать%20о%20пакетах" target="_blank" rel="noopener">Написать в Telegram</a>
+                </div>
+            </div>
+
+            <div class="hero-demo card-tilt" data-tilt>
+                <div class="demo-header">Демо: CRM-бот</div>
+                <div class="demo-body">
+                    <ul>
+                        <li>Автоматическая запись клиентов</li>
+                        <li>Напоминания и уведомления</li>
+                        <li>База клиентов + экспорт</li>
+                    </ul>
+                </div>
+                <div class="demo-footer">Срок: 2–4 дня • Гарантия: 3 мес.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about container reveal" id="about">
+        <h2>Обо мне</h2>
+        <p class="lead">Привет — меня зовут Матвей. 15 лет, создаю сайты, телеграм-ботов и мини-приложения для малого бизнеса. Мой фокус — <strong>автоматизация процессов</strong>: меньше рутины, больше продаж.</p>
+        <p>Работаю с: <strong>Telegram, Web, Python, JavaScript, SQlite3, aiogram3, React Native</strong>. Мой подход — быстро запускать рабочие решения и масштабировать их под бизнес-задачи клиента.</p>
+    </section>
+
+    <!-- SOLUTIONS / PACKAGES -->
+    <section class="solutions container" id="solutions">
+        <h2 class="reveal">Готовые решения</h2>
+        <p class="subtitle reveal">Прозрачные пакеты, чтобы быстро стартовать и тестировать спрос. Цены ориентировочные — каждый проект обсуждаем индивидуально.</p>
+
+        <div class="solutions-grid">
+            <!-- карточка -->
+            <article class="solution-card reveal card-tilt" data-tilt>
+                <div class="card-head">
+                    <h3>Простой лендинг</h3>
+                    <div class="price">5 000 ₽</div>
+                </div>
+                <p class="card-desc">Одностраничный лендинг для проверки гипотезы, с формой заявки и кнопкой связи в Telegram.</p>
+                <ul class="features">
+                    <li>Адаптивный дизайн</li>
+                    <li>Форма заявки + перенаправление в Telegram</li>
+                    <li>Базовая SEO-оптимизация</li>
+                </ul>
+                <a class="card-cta" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Интересует%20Простой%20лендинг%20(5000%20₽)">Заказать</a>
+            </article>
+
+            <article class="solution-card reveal card-tilt" data-tilt>
+                <div class="card-head">
+                    <h3>Простой Telegram-бот</h3>
+                    <div class="price">12 000 ₽</div>
+                </div>
+                <p class="card-desc">Базовый бот для приёма заявок, меню и уведомлений администратору.</p>
+                <ul class="features">
+                    <li>Меню и быстрая запись</li>
+                    <li>Уведомления в Telegram</li>
+                    <li>Экспорт заявок</li>
+                </ul>
+                <a class="card-cta" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Интересует%20Простой%20Telegram-бот%20(12000%20₽)">Заказать</a>
+            </article>
+
+            <article class="solution-card reveal card-tilt" data-tilt>
+                <div class="card-head">
+                    <h3>Сайт + бот</h3>
+                    <div class="price">35 000 ₽</div>
+                </div>
+                <p class="card-desc">Лендинг + интегрированный Telegram-бот для обработки заявок и автоподстановки данных.</p>
+                <ul class="features">
+                    <li>Лендинг + бот</li>
+                    <li>Интеграция форм</li>
+                    <li>Подключение оплат (опционально)</li>
+                </ul>
+                <a class="card-cta" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Интересует%20Сайт%20+%20бот%20(35000%20₽)">Заказать</a>
+            </article>
+
+            <article class="solution-card reveal card-tilt" data-tilt>
+                <div class="card-head">
+                    <h3>Мини-app</h3>
+                    <div class="price">40 000 ₽</div>
+                </div>
+                <p class="card-desc">Лёгкое мобильное приложение на React Native / PWA для приёма заявок и работы с клиентской базой.</p>
+                <ul class="features">
+                    <li>PWA или мобильная сборка</li>
+                    <li>База клиентов</li>
+                    <li>Push-уведомления</li>
+                </ul>
+                <a class="card-cta" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Интересует%20Мини-app%20(40000%20₽)">Заказать</a>
+            </article>
+
+            <article class="solution-card reveal card-tilt" data-tilt>
+                <div class="card-head">
+                    <h3>Мини-app для малого бизнеса</h3>
+                    <div class="price">55 000 ₽</div>
+                </div>
+                <p class="card-desc">Готовый набор функций для кафе/салонов/клиник: запись, база, акции, интеграции.</p>
+                <ul class="features">
+                    <li>Функции под нишу</li>
+                    <li>Интеграция CRM</li>
+                    <li>Поддержка и обновления</li>
+                </ul>
+                <a class="card-cta" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Интересует%20Мини-app%20для%20малого%20бизнеса%20(55000%20₽)">Заказать</a>
+            </article>
+
+            <article class="solution-card reveal card-tilt" data-tilt>
+                <div class="card-head">
+                    <h3>Бот для автоматизации бизнеса</h3>
+                    <div class="price">от 25 000 ₽</div>
+                </div>
+                <p class="card-desc">Сложная логика, интеграции (оплаты, CRM, Google Sheets), сценарии продаж, многопользовательский админ-панель.</p>
+                <ul class="features">
+                    <li>Сценарии продаж</li>
+                    <li>Интеграции и оплаты</li>
+                    <li>Настройки прав доступа</li>
+                </ul>
+                <a class="card-cta" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Интересует%20Бот%20для%20автоматизации%20 бизнеса%20(от%2025000%20₽)">Заказать</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="cases container reveal" id="cases">
+        <h2>Кейсы</h2>
+        <div class="cases-container">
+            <div class="case-card card-tilt" data-tilt>
+                <h3>CRM-бот для автосервиса</h3>
+                <p>Снижение времени на приём заказов, напоминания клиентам, история ремонтов. Рост возвратных клиентов на 18%.</p>
+            </div>
+            <div class="case-card card-tilt" data-tilt>
+                <h3>Сайт-лендинг для учебного центра</h3>
+                <p>Лендинг + форма + бот. Конверсия заявки → запись улучшена на 25%.</p>
+            </div>
+            <div class="case-card card-tilt" data-tilt>
+                <h3>Мини-приложение для кафе</h3>
+                <p>Заказ столика, акции, push-уведомления — клиент удержание +30%.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact container reveal" id="contact">
+        <h2>Связаться со мной</h2>
+        <p class="lead">Готов обсудить проект и показать демо. Быстрая консультация — бесплатно.</p>
+        <div class="contact-actions">
+            <a class="btn-primary btn-large" target="_blank" rel="noopener" href="https://t.me/aessgaz?text=Привет!%20Хочу%20консультацию%20и%20узнать%20о%20пакетах">Получить консультацию</a>
+            <a class="btn-ghost" href="#hero">Узнать больше</a>
+        </div>
+        <p class="small">Обращаю внимание: для оплаты и формальных договорённостей работаю через доверенное взрослое сопровождение/родителя (в связи с возрастом).</p>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        &copy; 2025 AESSPROD • Все права защищены.
+    </div>
+</footer>
+
+</body>
+</html>
